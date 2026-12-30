@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A surprise for Jiselle 🎀</title>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="sky" aria-hidden="true"></div>
+<div id="progress" aria-label="Progress"><span>💗</span><span>🤍</span><span>🤍</span><span>🤍</span></div>
+
+<main>
+  <section class="page active" id="page1">
+    <h1>Hello, Birthday Girl! 🎀</h1>
+    <p>Before you receive your birthday surprise, you must pass a very important test!</p>
+    <p><strong>Can you find the hidden treasure? 🐾</strong></p>
+    <div id="table"></div>
+    <p id="gameMsg" class="msg" aria-live="polite">A little fishy wants to hide…</p>
+    <button id="startBtn">Hide the fish 🐟</button>
+    <button id="toPage2" class="hidden">Continue to your surprise →</button>
+  </section>
+
+  <section class="page" id="page2">
+    <p>Okay, my baby. Before we continue, I have something I want you to hear. This is a little message from me to you. ❤️</p>
+    <div class="player">
+      <div class="heart" id="heart">💖</div>
+      <div class="bars" id="bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <button id="playBtn" aria-label="Play">▶</button>
+      <input type="range" id="seek" min="0" max="100" value="0" step="0.1" aria-label="Audio progress">
+      <div class="times"><span id="now">0:00</span><span id="total">0:00</span></div>
+      <p id="audioError" class="hidden">The message couldn’t load. Tell Jorich! 🙈</p>
+      <audio id="audio" preload="metadata">
+        <source src="assets/jiselle-birthday-message.mp3" type="audio/mpeg">
+      </audio>
+    </div>
+    <p>Did you listen to your boyfriend? Hehe. 🥹</p>
+    <button id="toPage3">Okay, next surprise! 💗</button>
+  </section>
+
+  <section class="page" id="page3">
+    <div class="card">
+      <h2>One last question, my baby! 🤭</h2>
+      <p>Who loves you the most in this entire universe? ❤️</p>
+      <form id="quiz">
+        <input type="text" id="answer" placeholder="Type your answer…" autocomplete="off" aria-label="Your answer">
+        <button>Submit Answer 💗</button>
+      </form>
+      <p id="quizMsg" class="msg" aria-live="polite"></p>
+    </div>
+    <div id="congrats" class="hidden">
+      <h1>CONGRATS, MY BABY! 🥹❤️</h1>
+      <p>Because of that, here’s a flower for you! 🌷</p>
+      <div class="bigflower">🌷</div>
+      <button id="openLetter">Open your letter 💌</button>
+    </div>
+  </section>
+
+  <section class="page" id="page4">
+    <div class="envelope" id="envelope"><div class="flap"></div><div class="seal">💗</div></div>
+    <article id="letter" class="hidden">
+      <div id="lines"></div>
+      <h1 id="greeting" class="reveal">HAPPY BIRTHDAY, JISELLE! 🎂❤️</h1>
+      <p id="sign" class="reveal">With all my love, Jorich. 💗</p>
+    </article>
+  </section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
